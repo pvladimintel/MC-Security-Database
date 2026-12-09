@@ -1,0 +1,67 @@
+SPAIN
+
+BANKS
+1. CaixaBank — caixabank.es
+2. Banco Santander — bancosantander.es
+3. BBVA — bbva.es
+4. Banco Sabadell — bancsabadell.com
+5. Bankinter — bankinter.com
+6. Unicaja — unicajabanco.es
+7. Abanca — abanca.com
+8. Kutxabank — kutxabank.es
+9. ING Spain — ing.es
+10. Openbank — openbank.es
+
+PAYMENT SERVICES
+1. Bizum — bizum.es
+2. PayPal — paypal.com
+3. Klarna — klarna.com
+4. Wise — wise.com
+5. Revolut — revolut.com
+
+EVERYDAY SHOPPING AND SUPERMARKETS
+1. Mercadona — mercadona.es
+2. Carrefour Spain — carrefour.es
+3. Lidl Spain — lidl.es
+4. Dia — dia.es
+5. Eroski — eroski.es
+6. Alcampo — alcampo.es
+7. Consum — consum.es
+8. El Corte Inglés — elcorteingles.es
+9. Amazon Spain — amazon.es
+10. AliExpress Spain — aliexpress.com
+
+PASSENGER AIRLINES
+1. Iberia — iberia.com
+2. Vueling — vueling.com
+3. Ryanair — ryanair.com
+4. Air Europa — aireuropa.com
+5. easyJet — easyjet.com
+
+PASSENGER BUS AND COACH SERVICES
+1. ALSA — alsa.es
+2. Avanza — avanzabus.com
+3. FlixBus — flixbus.es
+4. EMT Madrid — emtmadrid.es
+5. TMB (Transports Metropolitans de Barcelona) — tmb.cat
+
+PASSENGER RAILWAYS
+1. Renfe — renfe.com
+2. iryo — iryo.eu
+3. OUIGO Spain — ouigo.com
+4. Rodalies de Catalunya — gencat.cat
+5. Metro de Madrid — metromadrid.es
+
+TRAVEL AND HOTEL BOOKING
+1. Booking.com — booking.com
+2. Airbnb — airbnb.es
+3. Meliá Hotels International — melia.com
+4. Barceló Hotel Group — barcelo.com
+5. eDreams Spain — edreams.es
+
+PASSENGER CAR RENTAL
+1. Goldcar — goldcar.es
+2. Record go — recordrentacar.com
+3. Sixt Spain — sixt.es
+4. Europcar Spain — europcar.es
+5. Hertz Spain — hertz.es

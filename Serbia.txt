@@ -1,0 +1,64 @@
+SERBIA
+
+BANKS
+1. Banca Intesa Beograd — bancaintesa.rs
+2. OTP banka Srbija — otpbanka.rs
+3. UniCredit Bank Srbija — unicreditbank.rs
+4. Raiffeisen banka Srbija — raiffeisenbank.rs
+5. NLB Komercijalna banka — nlbkb.rs
+6. Banka Poštanska štedionica — posted.co.rs
+7. Erste Bank Srbija — erstebank.rs
+8. AIK Banka — aikbanka.rs
+9. Yettel Bank — yettelbank.rs
+10. Addiko Bank Srbija — addiko.rs
+
+PAYMENT SERVICES
+1. PayPal — paypal.com
+2. Wise — wise.com
+3. PaysafeCard — paysafecard.com
+4. Skrill — skrill.com
+5. Payoneer — payoneer.com
+
+EVERYDAY SHOPPING AND SUPERMARKETS
+1. Maxi — maxi.rs
+2. IDEA — idea.rs
+3. Lidl Srbija — lidl.rs
+4. Roda — roda.rs
+5. Univerexport — univerexport.rs
+6. DIS — dis.rs
+7. Ananas — ananas.rs
+8. ePlaneta — eplaneta.rs
+9. Tehnomanija — tehnomanija.rs
+10. Gigatron — gigatron.rs
+
+PASSENGER AIRLINES
+1. Air Serbia — airserbia.com
+2. Wizz Air — wizzair.com
+3. Lufthansa — lufthansa.com
+4. Turkish Airlines — turkishairlines.com
+5. Austrian Airlines — austrian.com
+
+PASSENGER BUS AND COACH SERVICES
+1. Lasta — lasta.rs
+2. Niš-ekspres — nis-ekspres.rs
+3. BAS (Beogradska autobuska stanica) — bas.rs
+4. Polazak — polazak.rs
+5. FlixBus — flixbus.rs
+
+PASSENGER RAILWAYS
+1. Srbija Voz — srbijavoz.rs
+2. Željeznički prevoz Crne Gore (ŽPCG) — zpcg.me
+
+TRAVEL AND HOTEL BOOKING
+1. Booking.com — booking.com
+2. Airbnb — airbnb.com
+3. Expedia — expedia.com
+4. Kontiki Travel — kontiki.rs
+5. Filip Travel — filiptravel.rs
+
+PASSENGER CAR RENTAL
+1. Sixt Serbia — sixt.rs
+2. Europcar Serbia — europcar.rs
+3. Hertz Serbia — hertz.rs
+4. Avis Serbia — avis.rs
+5. Enterprise Serbia — enterprise.rs

@@ -1,0 +1,67 @@
+ROMANIA
+
+BANKS
+1. Banca Transilvania — bancatransilvania.ro
+2. BCR (Banca Comercială Română) — bcr.ro
+3. BRD Groupe Société Générale — brd.ro
+4. ING Bank Romania — ing.ro
+5. Raiffeisen Bank Romania — raiffeisen.ro
+6. UniCredit Bank Romania — unicredit.ro
+7. CEC Bank — cec.ro
+8. Alpha Bank Romania — alphabank.ro
+9. Salt Bank — salt.bank
+10. Revolut — revolut.com
+
+PAYMENT SERVICES
+1. PayPal — paypal.com
+2. Wise — wise.com
+3. NETOPIA Payments — netopia-payments.com
+4. PayU Romania — payu.com
+5. PaysafeCard — paysafecard.com
+
+EVERYDAY SHOPPING AND SUPERMARKETS
+1. Kaufland Romania — kaufland.ro
+2. Lidl Romania — lidl.ro
+3. Carrefour Romania — carrefour.ro
+4. Mega Image — mega-image.ro
+5. Auchan Romania — auchan.ro
+6. Penny Romania — penny.ro
+7. Profi — profi.ro
+8. eMAG — emag.ro
+9. Altex — altex.ro
+10. Dedeman — dedeman.ro
+
+PASSENGER AIRLINES
+1. TAROM — tarom.ro
+2. Wizz Air — wizzair.com
+3. Ryanair — ryanair.com
+4. HiSky — hisky.aero
+5. Lufthansa — lufthansa.com
+
+PASSENGER BUS AND COACH SERVICES
+1. Autogari.RO — autogari.ro
+2. FlixBus — flixbus.ro
+3. Memento Bus — mementobus.com
+4. STB (Bucharest Public Transport) — stbsa.ro
+5. CTP Cluj-Napoca — ctpcj.ro
+
+PASSENGER RAILWAYS
+1. CFR Călători — cfrcalatori.ro
+2. Regio Călători — regiocalatori.ro
+3. Transferoviar Călători — transferoviarcalatori.ro
+4. Astra Trans Carpatic — astratranscarpatic.ro
+5. Softrans — softrans.ro
+
+TRAVEL AND HOTEL BOOKING
+1. Booking.com — booking.com
+2. Airbnb — airbnb.com.ro
+3. Travelminit — travelminit.ro
+4. LitoralulRomanesc.ro — litoralulromanesc.ro
+5. Christian Tour — christiantour.ro
+
+PASSENGER CAR RENTAL
+1. Autonom — autonom.ro
+2. Klass Wagen — klasswagen.com
+3. Sixt Romania — sixt.ro
+4. Europcar Romania — europcar.ro
+5. Avis Romania — avis.ro

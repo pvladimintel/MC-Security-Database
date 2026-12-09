@@ -1,0 +1,67 @@
+POLAND
+
+BANKS
+1. PKO Bank Polski — pkobp.pl
+2. Bank Pekao — pekao.com.pl
+3. Santander Bank Polska — santander.pl
+4. mBank — mbank.pl
+5. ING Bank Śląski — ing.pl
+6. Bank Millennium — bankmillennium.pl
+7. Alior Bank — aliorbank.pl
+8. BNP Paribas Bank Polska — bnpparibas.pl
+9. Credit Agricole Bank Polska — credit-agricole.pl
+10. VeloBank — velobank.pl
+
+PAYMENT SERVICES
+1. BLIK — blik.com
+2. PayPal — paypal.com
+3. PayU — payu.com
+4. Przelewy24 — przelewy24.pl
+5. Revolut — revolut.com
+
+EVERYDAY SHOPPING AND SUPERMARKETS
+1. Biedronka — biedronka.pl
+2. Lidl Polska — lidl.pl
+3. Kaufland Polska — kaufland.pl
+4. Auchan Polska — auchan.pl
+5. Carrefour Polska — carrefour.pl
+6. Dino — marketdino.pl
+7. Żabka — zabka.pl
+8. Allegro — allegro.pl
+9. Rossmann Polska — rossmann.pl
+10. Media Expert — mediaexpert.pl
+
+PASSENGER AIRLINES
+1. LOT Polish Airlines — lot.com
+2. Ryanair — ryanair.com
+3. Wizz Air — wizzair.com
+4. Lufthansa — lufthansa.com
+5. KLM — klm.pl
+
+PASSENGER BUS AND COACH SERVICES
+1. FlixBus — flixbus.pl
+2. e-podróżnik.pl — e-podroznik.pl
+3. Sindbad — sindbad.pl
+4. Neobus — neobus.pl
+5. Jakdojade — jakdojade.pl
+
+PASSENGER RAILWAYS
+1. PKP Intercity — intercity.pl
+2. BILKOM — bilkom.pl
+3. KOLEO — koleo.pl
+4. POLREGIO — polregio.pl
+5. Koleje Mazowieckie — mazowieckie.com.pl
+
+TRAVEL AND HOTEL BOOKING
+1. Booking.com — booking.com
+2. Airbnb — airbnb.pl
+3. Wakacje.pl — wakacje.pl
+4. Itaka — itaka.pl
+5. eSky.pl — esky.pl
+
+PASSENGER CAR RENTAL
+1. Panek — ipanek.pl
+2. Express Car Rental — express.pl
+3. Sixt Poland — sixt.pl
+4. Europcar Poland — europcar.pl
+5. Avis Poland — avis.pl

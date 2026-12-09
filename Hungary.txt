@@ -1,0 +1,66 @@
+HUNGARY
+
+BANKS
+1. OTP Bank — otpbank.hu
+2. MBH Bank — mbhbank.hu
+3. K&H Bank — kh.hu
+4. Erste Bank Hungary — erstebank.hu
+5. UniCredit Bank Hungary — unicreditbank.hu
+6. Raiffeisen Bank Hungary — raiffeisen.hu
+7. CIB Bank — cib.hu
+8. Gránit Bank — granitbank.hu
+9. MagNet Bank — magnetbank.hu
+10. Revolut — revolut.com
+
+PAYMENT SERVICES
+1. SimplePay (OTP Mobil) — simple.hu
+2. Barion — barion.com
+3. PayPal — paypal.com
+4. Wise — wise.com
+5. PaysafeCard — paysafecard.com
+
+EVERYDAY SHOPPING AND SUPERMARKETS
+1. Tesco Hungary — tesco.hu
+2. Lidl Hungary — lidl.hu
+3. SPAR Hungary — spar.hu
+4. ALDI Hungary — aldi.hu
+5. Penny Hungary — penny.hu
+6. Auchan Hungary — auchan.hu
+7. Kifli.hu — kifli.hu
+8. eMAG Hungary — emag.hu
+9. Alza.hu — alza.hu
+10. dm-drogerie markt Hungary — dm.hu
+
+PASSENGER AIRLINES
+1. Wizz Air — wizzair.com
+2. Ryanair — ryanair.com
+3. Lufthansa — lufthansa.com
+4. Air France — airfrance.hu
+5. KLM — klm.hu
+
+PASSENGER BUS AND COACH SERVICES
+1. Volánbusz / MÁV-csoport — mavcsoport.hu
+2. FlixBus — flixbus.hu
+3. BKK (Centre for Budapest Transport) — bkk.hu
+4. RegioJet — regiojet.hu
+5. Menetrendek.hu — menetrendek.hu
+
+PASSENGER RAILWAYS
+1. MÁV-START (Hungarian State Railways) — mav.hu
+2. GYSEV — gysev.hu
+3. RegioJet — regiojet.hu
+4. ÖBB — oebb.at
+
+TRAVEL AND HOTEL BOOKING
+1. Booking.com — booking.com
+2. Szallas.hu — szallas.hu
+3. Airbnb — airbnb.hu
+4. Danubius Hotels — danubiushotels.com
+5. Hunguest Hotels — hunguesthotels.hu
+
+PASSENGER CAR RENTAL
+1. Sixt Hungary — sixt.hu
+2. Europcar Hungary — europcar.hu
+3. Hertz Hungary — hertz.hu
+4. Avis Hungary — avis.hu
+5. Budget Hungary — budget.hu

@@ -1,0 +1,62 @@
+GREECE
+
+BANKS
+1. National Bank of Greece — nbg.gr
+2. Piraeus Bank — piraeusbank.gr
+3. Eurobank — eurobank.gr
+4. Alpha Bank — alpha.gr
+5. Optima bank — optimabank.gr
+6. Attica Bank — atticabank.gr
+7. Viva.com — viva.com
+8. Revolut — revolut.com
+
+PAYMENT SERVICES
+1. IRIS Payments (DIAS) — dias.com.gr
+2. PayPal — paypal.com
+3. Viva.com — viva.com
+4. Klarna — klarna.com
+5. Wise — wise.com
+
+EVERYDAY SHOPPING AND SUPERMARKETS
+1. Sklavenitis — sklavenitis.gr
+2. AB Vassilopoulos — ab.gr
+3. My market — mymarket.gr
+4. Lidl Greece — lidl-hellas.gr
+5. Masoutis — masoutis.gr
+6. Kritikos Supermarkets — kritikos-sm.gr
+7. efood market — e-food.gr
+8. Skroutz — skroutz.gr
+9. Public Greece — public.gr
+10. Plaisio — plaisio.gr
+
+PASSENGER AIRLINES
+1. AEGEAN Airlines — aegeanair.com
+2. SKY express — skyexpress.gr
+3. Ryanair — ryanair.com
+4. easyJet — easyjet.com
+5. Wizz Air — wizzair.com
+
+PASSENGER BUS AND COACH SERVICES
+1. KTEL Attikis — ktelattikis.gr
+2. KTEL Thessalonikis — ktelthes.gr
+3. OASA (Athens Urban Transport) — oasa.gr
+4. OASTH (Thessaloniki Urban Transport) — oasth.gr
+5. KTEL Kifisos — ktelbus.gr
+
+PASSENGER RAILWAYS
+1. Hellenic Train — hellenictrain.gr
+2. STASY (Athens Metro & Tram) — stasy.gr
+
+TRAVEL AND HOTEL BOOKING
+1. Booking.com — booking.com
+2. Airbnb — airbnb.gr
+3. Hotels.com — hotels.com
+4. Expedia — expedia.com
+5. Grecotel — grecotel.com
+
+PASSENGER CAR RENTAL
+1. AutoUnion Car Rental — autounion.gr
+2. Sixt Greece — sixt.gr
+3. Avis Greece — avis.gr
+4. Hertz Greece — hertz.gr
+5. Europcar Greece — europcar.gr
