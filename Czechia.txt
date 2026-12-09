@@ -1,0 +1,67 @@
+CZECHIA
+
+BANKS
+1. Česká spořitelna — csas.cz
+2. ČSOB — csob.cz
+3. Komerční banka — kb.cz
+4. Air Bank — airbank.cz
+5. Raiffeisenbank Czech Republic — rb.cz
+6. MONETA Money Bank — moneta.cz
+7. Fio banka — fio.cz
+8. UniCredit Bank Czech Republic — unicreditbank.cz
+9. mBank Czech Republic — mbank.cz
+10. Banka CREDITAS — creditas.cz
+
+PAYMENT SERVICES
+1. PayPal — paypal.com
+2. Twisto — twisto.cz
+3. Skip Pay — skippay.cz
+4. Wise — wise.com
+5. Revolut — revolut.com
+
+EVERYDAY SHOPPING AND SUPERMARKETS
+1. Rohlík.cz — www.rohlik.cz
+2. Košík.cz — kosik.cz
+3. Tesco Czech Republic (iTesco) — itesco.cz
+4. Albert Czech Republic — albert.cz
+5. Lidl Czech Republic — lidl.cz
+6. Kaufland Czech Republic — kaufland.cz
+7. Penny Market Czech Republic — penny.cz
+8. Billa Czech Republic — billa.cz
+9. Alza.cz — alza.cz
+10. dm drogerie markt Czech Republic — dm.cz
+
+PASSENGER AIRLINES
+1. Smartwings — smartwings.com
+2. Ryanair — ryanair.com
+3. Wizz Air — wizzair.com
+4. easyJet — easyjet.com
+5. Lufthansa — lufthansa.com
+
+PASSENGER BUS AND COACH SERVICES
+1. RegioJet — regiojet.cz
+2. FlixBus — flixbus.cz
+3. IDOS.cz — idos.cz
+4. Leo Express — leoexpress.com
+5. Arriva Czech Republic — arriva.cz
+
+PASSENGER RAILWAYS
+1. České dráhy (ČD) — cd.cz
+2. RegioJet — regiojet.cz
+3. Leo Express — leoexpress.com
+4. Arriva vlaky — arriva.cz
+5. GW Train Regio — gwtr.cz
+
+TRAVEL AND HOTEL BOOKING
+1. Booking.com — booking.com
+2. Slevomat — slevomat.cz
+3. Invia.cz — invia.cz
+4. Airbnb — airbnb.cz
+5. Čedok — cedok.cz
+
+PASSENGER CAR RENTAL
+1. Sixt Czech Republic — sixt.cz
+2. Europcar Czech Republic — europcar.cz
+3. Hertz Czech Republic — hertz.cz
+4. Avis Czech Republic — avis.cz
+5. Czechocar — czechocar.cz
