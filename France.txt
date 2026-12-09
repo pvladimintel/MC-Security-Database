@@ -1,0 +1,67 @@
+FRANCE
+
+BANKS
+1. Crédit Agricole — credit-agricole.fr
+2. BNP Paribas — mabanque.bnpparibas
+3. Société Générale — sg.fr
+4. Caisse d'Épargne — caisse-epargne.fr
+5. Banque Populaire — banquepopulaire.fr
+6. La Banque Postale — labanquepostale.fr
+7. Crédit Mutuel — creditmutuel.fr
+8. LCL — lcl.fr
+9. BoursoBank — boursobank.com
+10. Revolut — revolut.com
+
+PAYMENT SERVICES
+1. PayPal — paypal.com
+2. Paylib / Wero — paylib.fr
+3. Lydia — lydia.me
+4. Klarna — klarna.com
+5. Wise — wise.com
+
+EVERYDAY SHOPPING AND SUPERMARKETS
+1. E.Leclerc — e.leclerc
+2. Carrefour France — carrefour.fr
+3. Intermarché — intermarche.com
+4. Auchan — auchan.fr
+5. Courses U (Système U) — coursesu.com
+6. Lidl France — lidl.fr
+7. Monoprix — monoprix.fr
+8. Amazon France — amazon.fr
+9. Cdiscount — cdiscount.com
+10. Fnac — fnac.com
+
+PASSENGER AIRLINES
+1. Air France — airfrance.fr
+2. easyJet — easyjet.com
+3. Ryanair — ryanair.com
+4. Transavia France — transavia.com
+5. Vueling — vueling.com
+
+PASSENGER BUS AND COACH SERVICES
+1. FlixBus — flixbus.fr
+2. BlaBlaCar Bus — blablacar.fr
+3. RATP — ratp.fr
+4. Île-de-France Mobilités — iledefrance-mobilites.fr
+5. TCL (Lyon) — tcl.fr
+
+PASSENGER RAILWAYS
+1. SNCF Connect — sncf-connect.com
+2. Eurostar — eurostar.com
+3. Trenitalia France — trenitalia.com
+4. Ouigo — ouigo.com
+5. TER SNCF — sncf.com
+
+TRAVEL AND HOTEL BOOKING
+1. Booking.com — booking.com
+2. Airbnb — airbnb.fr
+3. Accor (ALL) — accor.com
+4. Expedia France — expedia.fr
+5. Voyages Pirates — voyagespirates.fr
+
+PASSENGER CAR RENTAL
+1. Sixt France — sixt.fr
+2. Europcar France — europcar.fr
+3. Hertz France — hertz.fr
+4. Avis France — avis.fr
+5. Enterprise France — enterprise.fr
